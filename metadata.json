@@ -1,0 +1,6 @@
+{
+  "name": "ShubhSankalpSewa",
+  "description": "Authentic Vedic Astrology Consultation, Online Kundli Reading, Daily Panchang, and Online Puja Booking platform with UPI QR payment and Pandit Ji consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
